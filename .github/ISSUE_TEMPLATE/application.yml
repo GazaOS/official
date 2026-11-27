@@ -1,0 +1,57 @@
+name: Maintainership Application
+description: Apply to become an Official GazaOS 16.2 device maintainer.
+title: "[Maintainer Application] <Device Name> (<codename>)"
+labels: ["maintainership", "application"]
+assignees: [Gtajisan]
+
+body:
+  - type: input
+    attributes:
+      label: "📱 Device Name & Codename"
+      description: "Example: Redmi Note 12 5G (stone)"
+      placeholder: "Device name (codename)"
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: "🧩 Device, Vendor & Kernel Sources"
+      description: "Provide public repository URLs (one per line)."
+      placeholder: |
+        https://github.com/username/device_xiaomi_stone
+        https://github.com/username/vendor_xiaomi_stone
+        https://github.com/username/kernel_xiaomi_stone
+    validations:
+      required: true
+
+  - type: input
+    attributes:
+      label: "📦 Unofficial / Test Build Link"
+      description: "Provide a link to a tested GazaOS 16.2 build for this device."
+      placeholder: "https://github.com/username/device_releases/releases/..."
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: "🐞 Known Issues & Test Status"
+      description: "Confirm RIL, Wi-Fi, BT, Camera, Fingerprint, Audio, and SELinux status."
+      placeholder: "SELinux Enforcing. Calls/Wi-Fi/BT/Cam/FP working. No known regressions."
+    validations:
+      required: true
+
+  - type: input
+    attributes:
+      label: "🧠 Building Experience"
+      description: "Summarize previous Android ROM / device bringup experience."
+      placeholder: "Example: Maintained LineageOS / Lunaris-AOSP devices for 2 years"
+    validations:
+      required: true
+
+  - type: input
+    attributes:
+      label: "💬 Maintainer Name & Contact"
+      description: "Display name for ro.gazaos.maintainer plus Telegram/GitHub handle."
+      placeholder: "Your Name (@githubhandle / @telegram)"
+    validations:
+      required: true
