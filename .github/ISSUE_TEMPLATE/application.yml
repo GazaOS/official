@@ -1,5 +1,5 @@
 name: Maintainership Application
-description: Apply to become an Official GazaOS 16.2 device maintainer.
+description: Submit an application to maintain an official device for GazaOS.
 title: "[Maintainer Application] <Device Name> (<codename>)"
 labels: ["maintainership", "application"]
 assignees: [Gtajisan]
@@ -7,16 +7,15 @@ assignees: [Gtajisan]
 body:
   - type: input
     attributes:
-      label: "📱 Device Name & Codename"
+      label: Device Name & Codename
       description: "Example: Redmi Note 12 5G (stone)"
-      placeholder: "Device name (codename)"
     validations:
       required: true
 
   - type: textarea
     attributes:
-      label: "🧩 Device, Vendor & Kernel Sources"
-      description: "Provide public repository URLs (one per line)."
+      label: Device Tree Sources
+      description: "Public repository links (device, vendor, kernel), one per line."
       placeholder: |
         https://github.com/username/device_xiaomi_stone
         https://github.com/username/vendor_xiaomi_stone
@@ -26,32 +25,28 @@ body:
 
   - type: input
     attributes:
-      label: "📦 Unofficial / Test Build Link"
-      description: "Provide a link to a tested GazaOS 16.2 build for this device."
-      placeholder: "https://github.com/username/device_releases/releases/..."
+      label: Link to Unofficial GazaOS Build
+      description: "Link to a tested GazaOS 16.2 build for this device."
     validations:
       required: true
 
   - type: textarea
     attributes:
-      label: "🐞 Known Issues & Test Status"
-      description: "Confirm RIL, Wi-Fi, BT, Camera, Fingerprint, Audio, and SELinux status."
-      placeholder: "SELinux Enforcing. Calls/Wi-Fi/BT/Cam/FP working. No known regressions."
+      label: Known Bugs / Subsystem Status
+      description: "Status of RIL, Wi-Fi, Bluetooth, Camera, Fingerprint, Audio, and SELinux."
     validations:
       required: true
 
   - type: input
     attributes:
-      label: "🧠 Building Experience"
-      description: "Summarize previous Android ROM / device bringup experience."
-      placeholder: "Example: Maintained LineageOS / Lunaris-AOSP devices for 2 years"
+      label: Building Experience
+      description: "Summary of Android ROM / device tree experience."
     validations:
       required: true
 
   - type: input
     attributes:
-      label: "💬 Maintainer Name & Contact"
-      description: "Display name for ro.gazaos.maintainer plus Telegram/GitHub handle."
-      placeholder: "Your Name (@githubhandle / @telegram)"
+      label: Contact (GitHub & Telegram)
+      placeholder: "@github / @telegram"
     validations:
       required: true
